@@ -4,7 +4,8 @@
 
 **Официальные приложения для Windows, macOS, Linux и Android**
 
-Версия: **0.3.1-beta** (build 127)
+Android и Huawei: **0.3.2-beta** (build 128)  
+Windows, macOS и Linux: **0.3.1-beta** (build 127)
 
 </div>
 
@@ -20,8 +21,8 @@
 | Старый компьютер с Windows 7 / 8 / 8.1 | **[Установщик для Windows 7](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-Setup-0.3.1-beta-win7-x64.exe)** |
 | Mac (Apple Silicon или Intel) — не проверено вживую | **[Установщик для macOS (.pkg)](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-0.3.1-beta-macos.pkg)** |
 | Ubuntu, Debian, Mint | **[Пакет .deb](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/opengate-vpn_0.3.1.beta_amd64.deb)** |
-| Любой Android-телефон | **[Универсальный APK](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-0.3.1-beta-android-universal.apk)** |
-| Huawei / Honor без сервисов Google | **[Универсальный APK для Huawei](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-0.3.1-beta-android-huawei-universal.apk)** |
+| Любой Android-телефон | **[Универсальный APK](https://github.com/OpenGateApps/opengate-vpn/releases/download/android-v0.3.2-beta/OpenGate-0.3.2-beta-android-universal.apk)** |
+| Huawei / Honor без сервисов Google | **[Универсальный APK для Huawei](https://github.com/OpenGateApps/opengate-vpn/releases/download/android-v0.3.2-beta/OpenGate-0.3.2-beta-android-huawei-universal.apk)** |
 
 ---
 
@@ -60,12 +61,12 @@ Windows 0.2.x: переход согласуйте с поддержкой ин�
 
 | Телефон | Файл |
 |---|---|
-| Универсальный — подходит всем (рекомендуется) | [OpenGate-0.3.1-beta-android-universal.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-0.3.1-beta-android-universal.apk) |
-| Современные телефоны, 64 бит (arm64) — файл меньше | [OpenGate-0.3.1-beta-android-arm64-v8a.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-0.3.1-beta-android-arm64-v8a.apk) |
-| Старые 32-битные телефоны (armeabi-v7a) | [OpenGate-0.3.1-beta-android-armeabi-v7a.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-0.3.1-beta-android-armeabi-v7a.apk) |
-| Эмулятор, Chromebook (x86_64) | [OpenGate-0.3.1-beta-android-x86_64.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-0.3.1-beta-android-x86_64.apk) |
+| Универсальный — подходит всем (рекомендуется) | [OpenGate-0.3.2-beta-android-universal.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/android-v0.3.2-beta/OpenGate-0.3.2-beta-android-universal.apk) |
+| Современные телефоны, 64 бит (arm64) — файл меньше | [OpenGate-0.3.2-beta-android-arm64-v8a.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/android-v0.3.2-beta/OpenGate-0.3.2-beta-android-arm64-v8a.apk) |
+| Старые 32-битные телефоны (armeabi-v7a) | [OpenGate-0.3.2-beta-android-armeabi-v7a.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/android-v0.3.2-beta/OpenGate-0.3.2-beta-android-armeabi-v7a.apk) |
+| Эмулятор, Chromebook (x86_64) | [OpenGate-0.3.2-beta-android-x86_64.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/android-v0.3.2-beta/OpenGate-0.3.2-beta-android-x86_64.apk) |
 
-Android 0.3.0-beta: обновление из приложения для APK с сайта и Huawei станет доступно после отдельной выкладки соответствующих каналов (direct/Huawei). Android 0.2.x: сохраните ссылку на подписку, удалите старый клиент, установите APK своего бренда и повторно импортируйте подписку. Для 0.2.7 установка поверх невозможна из-за смены подписи APK.
+Android 0.3.2-beta: улучшено масштабирование текста. Подключение после перезагрузки устройства включается отдельно в настройках.
 
 ## Huawei
 
@@ -73,10 +74,10 @@ Android 0.3.0-beta: обновление из приложения для APK с
 
 | Телефон | Файл |
 |---|---|
-| Универсальный — подходит всем (рекомендуется) | [OpenGate-0.3.1-beta-android-huawei-universal.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-0.3.1-beta-android-huawei-universal.apk) |
-| Современные телефоны, 64 бит (arm64) — файл меньше | [OpenGate-0.3.1-beta-android-huawei-arm64-v8a.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-0.3.1-beta-android-huawei-arm64-v8a.apk) |
-| Старые 32-битные телефоны (armeabi-v7a) | [OpenGate-0.3.1-beta-android-huawei-armeabi-v7a.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-0.3.1-beta-android-huawei-armeabi-v7a.apk) |
-| Эмулятор, Chromebook (x86_64) | [OpenGate-0.3.1-beta-android-huawei-x86_64.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.1-beta/OpenGate-0.3.1-beta-android-huawei-x86_64.apk) |
+| Универсальный — подходит всем (рекомендуется) | [OpenGate-0.3.2-beta-android-huawei-universal.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/android-v0.3.2-beta/OpenGate-0.3.2-beta-android-huawei-universal.apk) |
+| Современные телефоны, 64 бит (arm64) — файл меньше | [OpenGate-0.3.2-beta-android-huawei-arm64-v8a.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/android-v0.3.2-beta/OpenGate-0.3.2-beta-android-huawei-arm64-v8a.apk) |
+| Старые 32-битные телефоны (armeabi-v7a) | [OpenGate-0.3.2-beta-android-huawei-armeabi-v7a.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/android-v0.3.2-beta/OpenGate-0.3.2-beta-android-huawei-armeabi-v7a.apk) |
+| Эмулятор, Chromebook (x86_64) | [OpenGate-0.3.2-beta-android-huawei-x86_64.apk](https://github.com/OpenGateApps/opengate-vpn/releases/download/android-v0.3.2-beta/OpenGate-0.3.2-beta-android-huawei-x86_64.apk) |
 
 ## iPhone / iPad
 
