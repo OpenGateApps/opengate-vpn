@@ -12,6 +12,34 @@ Android: **0.3.9-beta** (build 139). Windows, macOS и Linux: 0.3.8-beta.
 
 Все версии и платформы одним списком, с контрольными суммами и известными ограничениями: **https://apps.gatenetwork.org/download/?brand=opengate**
 
+## Как выглядит
+
+### Телефон (Android)
+
+<p align="center">
+  <img src="screenshots/phone-home.png" width="30%" alt="OpenGate Connect: главный экран, VPN подключён">
+  <img src="screenshots/phone-servers.png" width="30%" alt="OpenGate Connect: список серверов">
+  <img src="screenshots/phone-mode.png" width="30%" alt="OpenGate Connect: режимы VPN">
+</p>
+
+### Компьютер (Windows, macOS, Linux)
+
+<p align="center">
+  <img src="screenshots/desktop-home.png" width="30%" alt="OpenGate Connect: главное окно, VPN подключён">
+  <img src="screenshots/desktop-servers.png" width="30%" alt="OpenGate Connect: список серверов">
+  <img src="screenshots/desktop-routing.png" width="30%" alt="OpenGate Connect: маршрутизация">
+</p>
+
+### Android TV
+
+<p align="center">
+  <img src="screenshots/tv-home.png" width="92%" alt="OpenGate Connect: главный экран на телевизоре">
+</p>
+
+<sub>Снимки интерфейса приложения с демонстрационными данными.</sub>
+
+---
+
 ## Минимальные системные требования
 
 | Платформа | Минимальная версия |
@@ -29,7 +57,7 @@ Android: **0.3.9-beta** (build 139). Windows, macOS и Linux: 0.3.8-beta.
 |---|---|
 | Компьютер с Windows 10 или 11 | **[Установщик для Windows](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.9-beta/OpenGate-Setup-0.3.8-beta-x64.exe)** |
 | Старый компьютер с Windows 7 SP1 / 8 / 8.1 | **[Установщик для Windows 7](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.9-beta/OpenGate-Setup-0.3.8-beta-win7-x64.exe)** |
-| Mac (Apple Silicon или Intel) — не проверено вживую | **[Установщик для macOS (.pkg)](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.9-beta/OpenGate-0.3.8-beta-macos.pkg)** |
+| Mac (Apple Silicon или Intel) — [как открыть](#macos) | **[Установщик для macOS (.pkg)](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.9-beta/OpenGate-0.3.8-beta-macos.pkg)** |
 | Ubuntu, Debian, Mint | **[Пакет .deb](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.9-beta/opengate-vpn_0.3.8.beta_amd64.deb)** |
 | Телефон с Android 7.0 или новее | **[Универсальный APK](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.9-beta/OpenGate-0.3.9-beta-android-universal.apk)** |
 | Huawei / Honor без сервисов Google | **[Универсальный APK для Huawei](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.9-beta/OpenGate-0.3.9-beta-android-huawei-universal.apk)** |
@@ -44,7 +72,7 @@ Android: **0.3.9-beta** (build 139). Windows, macOS и Linux: 0.3.8-beta.
 | Windows 7 SP1 / 8 / 8.1, 64 бит | [OpenGate-Setup-0.3.8-beta-win7-x64.exe](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.9-beta/OpenGate-Setup-0.3.8-beta-win7-x64.exe) |
 | Windows 7 SP1 / 8 / 8.1, 32 бит — не проверено на реальном железе | [OpenGate-Setup-0.3.8-beta-win7-x86.exe](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.9-beta/OpenGate-Setup-0.3.8-beta-win7-x86.exe) |
 
-Цифровой подписи Windows нет: SmartScreen → «Подробнее» → «Выполнить в любом случае».
+Windows может показать предупреждение SmartScreen: установщик пока не подписан сертификатом разработчика. Мы этим занимаемся, всё в процессе. Чтобы запустить его, нажмите «Подробнее» → «Выполнить в любом случае».
 
 [Проверить обновления](https://apps.gatenetwork.org/download/?brand=opengate#check-updates): В приложении на Windows 10/11: Настройки → О программе → «Проверить обновления». Каналы Windows beta и stable не входят в этот выпуск (OTA-B127: HOLD). Если приложение не предлагает обновление, скачайте установщик для своего бренда со страницы загрузок, сверьте SHA‑256 и запустите вручную.
 
@@ -57,7 +85,23 @@ Windows 0.2.x: переход согласуйте с поддержкой ин�
 | Universal (Apple Silicon и Intel), .pkg | [OpenGate-0.3.8-beta-macos.pkg](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.9-beta/OpenGate-0.3.8-beta-macos.pkg) |
 | То же, образ диска | [OpenGate-0.3.8-beta-macos.dmg](https://github.com/OpenGateApps/opengate-vpn/releases/download/v0.3.9-beta/OpenGate-0.3.8-beta-macos.dmg) |
 
-Не проверено вживую. Если macOS предупреждает о неизвестном разработчике: правая кнопка мыши по файлу → «Открыть».
+### Как открыть на macOS
+
+Приложение пока не подписано сертификатом разработчика Apple и не прошло нотаризацию, поэтому macOS не даёт открыть его сразу. Мы этим занимаемся, всё в процессе. Скачивайте файлы только отсюда или со страницы загрузок.
+
+**macOS 15 Sequoia и новее**
+
+1. Откройте скачанный `.pkg` двойным щелчком. В предупреждении нажмите «Готово» (не «Переместить в Корзину»).
+2. Откройте меню Apple → «Системные настройки» → «Конфиденциальность и безопасность» и прокрутите до раздела «Безопасность».
+3. Нажмите «Всё равно открыть». Кнопка доступна около часа после попытки запуска.
+4. Подтвердите «Всё равно открыть» и введите пароль Mac. Дальше откроется обычный установщик.
+
+**macOS 13 Ventura и 14 Sonoma**
+
+1. Щёлкните по `.pkg` правой кнопкой мыши (или с клавишей Control) → «Открыть».
+2. В предупреждении нажмите «Открыть».
+
+Если берёте `.dmg`: перетащите приложение в «Программы» и так же разрешите его первый запуск.
 
 ## Linux
 
