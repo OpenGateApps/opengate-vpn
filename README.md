@@ -134,7 +134,7 @@ Android 0.3.7-beta: улучшено масштабирование текста
 
 ## iPhone / iPad
 
-Установка через TestFlight: **https://testflight.apple.com/join/9Wt2Fr3Y**
+Установка через TestFlight: **https://testflight.apple.com/join/Jjy5s4s5**
 
 ---
 
